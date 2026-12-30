@@ -1,0 +1,96 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2222 >>
+stream
+0.07 0.24 0.26 rg 0 725 595 117 re f
+BT /F2 10 Tf 0.70 0.91 0.82 rg 1 0 0 1 44 801 Tm (CARE ATLAS  /  PROJECT REPORT) Tj ET
+BT /F2 25 Tf 1 1 1 rg 1 0 0 1 44 756 Tm (Healthcare Information Website) Tj ET
+0.75 0.83 0.79 RG 44 42 m 551 42 l S
+BT /F1 9 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 26 Tm (CareAtlas | HTML and CSS student project) Tj ET
+BT /F2 9 Tf 0.12 0.22 0.26 rg 1 0 0 1 535 26 Tm (1) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 690 Tm (Project title) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 667 Tm (CareAtlas - Everyday Health Information) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 629 Tm (Objective) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 606 Tm (To create a simple, responsive website that helps visitors explore everyday health) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 590 Tm (topics and find links to trusted health information.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 552 Tm (Introduction) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 529 Tm (Health information can be hard to find and understand. CareAtlas brings short, easy-) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 513 Tm (to-read guides together in one place. The site is a student project for general) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 497 Tm (education.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 459 Tm (Project description) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 436 Tm (The website has one page built with HTML and CSS. Visitors can use the navigation) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 420 Tm (links to move between health topics, healthy habits, trusted resources and the about) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 404 Tm (section. Each topic card opens to show a short guide and a source link.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 366 Tm (Technology) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 343 Tm (HTML provides the page structure, headings, links and expandable guides. CSS) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 327 Tm (controls the colors, typography, spacing and responsive layout. Original SVG) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 311 Tm (illustrations are stored in the images folder.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2736 >>
+stream
+0.07 0.24 0.26 rg 0 725 595 117 re f
+BT /F2 10 Tf 0.70 0.91 0.82 rg 1 0 0 1 44 801 Tm (CARE ATLAS  /  PROJECT REPORT) Tj ET
+BT /F2 25 Tf 1 1 1 rg 1 0 0 1 44 756 Tm (Features and future work) Tj ET
+0.75 0.83 0.79 RG 44 42 m 551 42 l S
+BT /F1 9 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 26 Tm (CareAtlas | HTML and CSS student project) Tj ET
+BT /F2 9 Tf 0.12 0.22 0.26 rg 1 0 0 1 535 26 Tm (2) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 690 Tm (Key features) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 667 Tm (Six expandable guides cover nutrition, physical activity, sleep, mental health,) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 651 Tm (checkups and healthy living. The site includes original illustrations, clear) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 635 Tm (navigation, keyboard-friendly controls and links to MedlinePlus and WHO. The layout) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 619 Tm (adapts to smaller screens.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 581 Tm (Limitations) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 558 Tm (The site contains a small set of general guides. It does not provide personal) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 542 Tm (medical advice, appointments, diagnoses or accounts. It has no database or live) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 526 Tm (health data. Visitors should speak with a qualified health professional for personal) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 510 Tm (advice.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 472 Tm (Future work) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 449 Tm (More topics, a search feature and additional language options could be added later.) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 433 Tm (A qualified health professional could review expanded content before publication.) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 417 Tm (Future work could also include more accessibility testing.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 379 Tm (Conclusion) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 356 Tm (CareAtlas demonstrates how HTML and CSS can present useful health information in a) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 340 Tm (clear and responsive format. Its simple structure makes the project easy to open,) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 324 Tm (maintain and explain.) Tj ET
+BT /F2 15 Tf 0.03 0.39 0.34 rg 1 0 0 1 44 286 Tm (Information sources) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 263 Tm (MedlinePlus: medlineplus.gov/healthtopics.html. World Health Organization:) Tj ET
+BT /F1 11 Tf 0.12 0.22 0.26 rg 1 0 0 1 44 247 Tm (who.int/health-topics. Individual guides link to their relevant source pages.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000002546 00000 n 
+0000002682 00000 n 
+0000005470 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5606
+%%EOF
