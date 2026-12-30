@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#9bcbb8"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="600" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#e7f5e8"/><stop offset="1" stop-color="#acd9c6"/></linearGradient>
+  <linearGradient id="coat" x1="240" y1="240" x2="475" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#d2e9df"/></linearGradient>
+</defs>
+<rect width="600" height="440" fill="url(#bg)"/>
+<rect x="20" y="20" width="560" height="400" rx="28" fill="url(#dots)" opacity=".55"/>
+<circle cx="350" cy="212" r="165" fill="#c5e6d6" stroke="#a5cfbb" stroke-width="1.5"/>
+<circle cx="350" cy="212" r="142" stroke="#a5cfbb" stroke-width="1.5" stroke-dasharray="5 7"/>
+<path d="M0 365 Q155 327 300 365 T600 350 V440 H0Z" fill="#a2d0bb" opacity=".6"/>
+<!-- clinician -->
+<path d="M267 185 C247 137 265 85 316 75 C370 60 407 100 405 153 L399 213 L272 227Z" fill="#203f43"/>
+<path d="M292 196 Q276 218 245 228 Q210 237 198 281 L163 440 H492 L465 281 Q457 244 412 229 L367 209Z" fill="url(#coat)" stroke="#547c73" stroke-width="2.5"/>
+<path d="M307 194 L303 224 L332 255 L370 220 L365 186Z" fill="#b97c59" stroke="#694a3f" stroke-width="2"/>
+<path d="M299 219 L332 249 L367 215 L391 246 L355 440 H296 L276 246Z" fill="#21877b" stroke="#226b62" stroke-width="2"/>
+<path d="M292 219 L263 235 L277 266 L257 281 L297 440 H321 L306 274Z" fill="#f9fdf8" stroke="#71968b" stroke-width="2"/>
+<path d="M369 214 L397 228 L385 258 L404 278 L357 440 H340 L358 272Z" fill="#f9fdf8" stroke="#71968b" stroke-width="2"/>
+<path d="M276 140 Q277 102 326 100 Q375 97 387 136 L380 173 Q374 204 347 214 Q329 221 308 202 Q287 181 282 160Z" fill="#d79b72" stroke="#694a3f" stroke-width="2.5"/>
+<path d="M276 148 Q264 115 286 91 Q311 66 351 83 Q389 88 397 127 Q375 128 359 105 Q331 130 283 130 L283 151Z" fill="#203f43"/>
+<path d="M278 148 Q263 140 266 159 Q267 173 282 174" fill="#d79b72" stroke="#694a3f" stroke-width="2"/>
+<path d="M300 148 Q310 143 318 148 M345 148 Q355 143 364 148" stroke="#553c33" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="311" cy="153" r="2.8" fill="#263839"/><circle cx="354" cy="153" r="2.8" fill="#263839"/>
+<path d="M331 154 L327 169 L333 171 M317 183 Q333 194 350 181" stroke="#86583f" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M288 226 Q270 239 272 273 L278 300 M379 224 Q397 241 392 267 L384 299" stroke="#244d50" stroke-width="5" stroke-linecap="round"/>
+<path d="M278 300 Q293 321 310 302" stroke="#244d50" stroke-width="4"/>
+<circle cx="310" cy="300" r="9" fill="#b3d6cb" stroke="#244d50" stroke-width="3"/>
+<path d="M384 299 Q380 309 373 311" stroke="#244d50" stroke-width="4" stroke-linecap="round"/>
+<path d="M419 291 H457 V320 Q438 330 419 320Z" fill="#e4f2e9" stroke="#71968b" stroke-width="2"/>
+<path d="M428 288 V300 M438 290 V301" stroke="#278578" stroke-width="3" stroke-linecap="round"/>
+<path d="M218 300 L196 440 M457 331 L473 440" stroke="#8aaa9e" stroke-width="2"/>
+<!-- floating monitor -->
+<rect x="33" y="91" width="200" height="126" rx="20" fill="#557d6c" opacity=".15"/>
+<rect x="28" y="84" width="200" height="126" rx="20" fill="#f8fdf7" stroke="#8ab9a4" stroke-width="2"/>
+<rect x="42" y="98" width="34" height="34" rx="11" fill="#d8efe2"/>
+<path d="M49 113 Q53 104 59 111 Q66 104 70 113 Q69 120 59 126 Q49 120 49 113Z" fill="#168578"/>
+<path d="M87 108 H157 M87 119 H131" stroke="#9dbeb0" stroke-width="4" stroke-linecap="round"/>
+<path d="M43 168 H76 L85 148 L96 187 L109 158 L117 168 H211" stroke="#17887a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- medical plus badge -->
+<rect x="474" y="47" width="77" height="77" rx="24" fill="#f7fcf5" stroke="#91bfa9" stroke-width="2"/>
+<path d="M506 64 H519 V79 H534 V92 H519 V107 H506 V92 H491 V79 H506Z" fill="#168578"/>
+<circle cx="80" cy="294" r="7" fill="#8cbea6"/><circle cx="526" cy="257" r="5" fill="#84b59f"/>
+</svg>
